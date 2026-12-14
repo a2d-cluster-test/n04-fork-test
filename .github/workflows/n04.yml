@@ -1,0 +1,9 @@
+name: n04-skuska
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  skuska:
+    runs-on: [self-hosted, t3172-n04]
+    steps:
+      - run: echo "N-04 skuska, bez tajomstiev"
